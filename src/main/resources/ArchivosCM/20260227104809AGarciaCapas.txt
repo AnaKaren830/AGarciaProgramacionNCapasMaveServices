@@ -1,0 +1,4 @@
+Anayansi|Gomez|Mesa|anayansi7@gmail.com|password1|12/09/1999|F|5567112212|9909125567|GAME990912MJRSN|Guerrero|11|09
+Carmen|Flores|Diazcarmen12@gmail.com|password1|09/11/2003|F|5687001234|8809770789|FCDI031109MCCRSN|Vicente|02|67
+Jairo|Moreno|España|jairom@gmail.com|password1|12/09/2002|M|5609125565|8846094412|MJES020912MBCRSN|Cruz|07|11
+Fatima|García|Montiel|fatima@gmail.com|password1|10/05/1999|F|0912781234|0912671291|GFMO990510MJCRSN|Lusia|09|12
